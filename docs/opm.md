@@ -38,7 +38,8 @@ print(plugin.extract("a free and open-source voice assistant", lang="en-US"))
 | `get_extractor(lang=None)` | The `Rake` object for the language. The plugin keeps one for each code. |
 | `supported_langs` | The set of base language codes that have a stopword list. |
 
-With no `lang`, the plugin uses the language of the OVOS configuration.
+With no `lang`, the plugin uses the `lang` key of its own configuration, `RakeKeywordExtractor({"lang": "pt-PT"})`.
+Without that key, it uses the language of the active OVOS session.
 A language with no list raises `ValueError`. The [limits](keywords.md#limits) of `Rake` apply.
 
 ---
