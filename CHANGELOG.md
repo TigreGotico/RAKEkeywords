@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.3.2a3](https://github.com/TigreGotico/RAKEkeywords/tree/0.3.2a3) (2026-12-23)
+
+[Full Changelog](https://github.com/TigreGotico/RAKEkeywords/compare/0.3.2a2...0.3.2a3)
+
+**Merged pull requests:**
+
+- docs: README, docs index, navigation and agent hints [\#17](https://github.com/TigreGotico/RAKEkeywords/pull/17) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
+
 ## [0.3.2a2](https://github.com/TigreGotico/RAKEkeywords/tree/0.3.2a2) (2026-09-26)
 
 [Full Changelog](https://github.com/TigreGotico/RAKEkeywords/compare/0.3.2a1...0.3.2a2)
